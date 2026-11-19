@@ -8,8 +8,8 @@
 		{"id":"f85e420e4bb8d9d1","type":"text","text":"#### [Subsurface Carbon Dioxide Research Group](https://www.imperial.ac.uk/subsurface-co2/)\n*\"We research carbon dioxide migration and trapping underground, and the geological limitations to deploying carbon storage at gigatonne scales\"*\n#energy","x":-1360,"y":949,"width":250,"height":356,"color":"4"},
 		{"id":"001993c80c7c6ca3","type":"text","text":"### [Computing](https://www.imperial.ac.uk/computing/)","x":-2415,"y":660,"width":250,"height":60,"color":"5"},
 		{"id":"f1783325fd917629","type":"text","text":"# Imperial","x":-135,"y":-200,"width":250,"height":60},
-		{"id":"2e47f153358ceaa0","type":"file","file":"projects/academic-network/Imperial Networks.md","x":280,"y":-1144,"width":680,"height":944},
-		{"id":"15d7e8a731caab7b","type":"file","file":"projects/academic-network/Wider Networks.md","x":-630,"y":-1144,"width":680,"height":456},
+		{"id":"2e47f153358ceaa0","type":"file","file":"projects/-network/Imperial Networks.md","x":280,"y":-1144,"width":680,"height":944},
+		{"id":"15d7e8a731caab7b","type":"file","file":"projects/-network/Wider Networks.md","x":-630,"y":-1144,"width":680,"height":456},
 		{"id":"418ba79d0b69638c","type":"text","text":"# Stubs\n\n- [Centre for eXplainable Artificial Intelligence (XAI)](https://www.imperial.ac.uk/explainable-artificial-intelligence/)\n- [Artificial Intelligence Network](https://www.imperial.ac.uk/artificial-intelligence/)\n- ","x":-1272,"y":-1144,"width":384,"height":393},
 		{"id":"8ecb85c876671181","type":"text","text":"#### [Qatar Carbonate and Carbon Storage Research Centre](https://www.imperial.ac.uk/carbon-capture-and-storage/)\n- CCS Research. Collaboration between Imperial, Shell, and the state of Qatar\n- Has an associated network\n#energy","x":-1968,"y":959,"width":258,"height":321,"color":"4"},
 		{"id":"fb42376da0ecff68","type":"text","text":"#### [Clean Energy Processes](https://www.imperial.ac.uk/clean-energy-processes/)\n- V broad, but does research on modelling specific processes of energy (e.g. solar, carbon capture, batteries), and the implications of this (e.g. how [much carbon we could capture by 2050](https://www.cell.com/cell-reports-sustainability/fulltext/S2949-7906(24)00201-5))\n#energy\n","x":-2339,"y":959,"width":349,"height":442,"color":"6"},
@@ -37,11 +37,11 @@
 		{"id":"f3d3922a654064e9","type":"text","text":"#### [Safe Artificial Intelligence Lab (SAIL)](https://sail.doc.ic.ac.uk/)\n*\"particularly active in the following topics:*\n- *Scalable methods and tools for the verification of neural networks, including CNNs, and RNNs.*\n- *AI-based specification languages and logic-based verification methods for reasoning about agent-based systems.*\n- *Safe reinforcement learning for agent-based systems.\"*\n\nProduce a lot of [open source software](https://sail.doc.ic.ac.uk/software/), focussing mostly on verification of ML methods. Could be useful to add verification layers for failure-sensitive systems (e.g. Hydrogen\n#ML #star","x":-3501,"y":959,"width":366,"height":502,"color":"5"},
 		{"id":"7bc31ab062dae56c","type":"text","text":"### [Electrical Engineering](https://www.imperial.ac.uk/electrical-engineering/research/)","x":-2066,"y":662,"width":266,"height":58,"color":"3"},
 		{"id":"33f07bc83d74884f","type":"text","text":"#### [Control and Power](https://www.imperial.ac.uk/electrical-engineering/research/control-and-power/research/)\n- Not a lord of the rings chapter\n- Power system planning, smart grids\n\n#energy #tangential","x":-2665,"y":959,"width":250,"height":329,"color":"3"},
-		{"id":"b47060f5907d61e4","x":3450,"y":-200,"width":250,"height":60,"type":"text","text":"# UCL"},
+		{"id":"b47060f5907d61e4","type":"text","text":"# UCL","x":3450,"y":-200,"width":250,"height":60},
 		{"id":"4d3e20aaaa7be339","type":"text","text":"### [Sustainability](https://www.imperial.ac.uk/school-of-convergence-science/sustainability/)","x":1961,"y":660,"width":250,"height":60},
-		{"id":"186d5449c7d51b5b","x":3447,"y":660,"width":273,"height":60,"type":"text","text":"### [UCL Energy Institute](https://www.ucl.ac.uk/bartlett/environment-energy-resources/energy/research-ucl-energy-institute)"},
-		{"id":"abc371d80db8f5aa","x":3450,"y":201,"width":250,"height":60,"type":"text","text":"## [The Bartlett](https://www.ucl.ac.uk/bartlett/)"},
-		{"id":"f614f298ab36756f","x":3459,"y":947,"width":250,"height":293,"type":"text","text":"#### [Energy Systems and Artificial Intelligence Lab](https://www.ucl.ac.uk/bartlett/environment-energy-resources/energy/research-ucl-energy-institute/energy-systems-and-artificial-intelligence-lab)\n- Wind power forecasts, application of AI/ML to energy system models\n- Led by this guy: [Aidan O'Sullivan](https://aidanosull.github.io/index.html)\n\t- Co-founder of Carbon Re"}
+		{"id":"186d5449c7d51b5b","type":"text","text":"### [UCL Energy Institute](https://www.ucl.ac.uk/bartlett/environment-energy-resources/energy/research-ucl-energy-institute)","x":3447,"y":660,"width":273,"height":60},
+		{"id":"abc371d80db8f5aa","type":"text","text":"## [The Bartlett](https://www.ucl.ac.uk/bartlett/)","x":3450,"y":201,"width":250,"height":60},
+		{"id":"f614f298ab36756f","type":"text","text":"#### [Energy Systems and Artificial Intelligence Lab](https://www.ucl.ac.uk/bartlett/environment-energy-resources/energy/research-ucl-energy-institute/energy-systems-and-artificial-intelligence-lab)\n- Wind power forecasts, application of AI/ML to energy system models\n- Led by this guy: [Aidan O'Sullivan](https://aidanosull.github.io/index.html)\n\t- Co-founder of Carbon Re","x":3459,"y":947,"width":250,"height":293}
 	],
 	"edges":[
 		{"id":"ef9f942c114af036","fromNode":"f1783325fd917629","fromSide":"bottom","toNode":"e9b9ff37496c1b7a","toSide":"top"},
@@ -86,5 +86,9 @@
 		{"id":"d01433a6d8ce07a9","fromNode":"b47060f5907d61e4","fromSide":"bottom","toNode":"abc371d80db8f5aa","toSide":"top"},
 		{"id":"49fcd47c6e8c61f1","fromNode":"abc371d80db8f5aa","fromSide":"bottom","toNode":"186d5449c7d51b5b","toSide":"top"},
 		{"id":"0d1e071b0540b802","fromNode":"186d5449c7d51b5b","fromSide":"bottom","toNode":"f614f298ab36756f","toSide":"top"}
-	]
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
 }
